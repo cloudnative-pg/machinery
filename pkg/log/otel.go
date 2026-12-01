@@ -272,10 +272,11 @@ func newOpenTelemetryExporter() (sdklog.Exporter, error) {
 }
 
 // newOpenTelemetryTLSConfig returns the TLS configuration of an exporter with
-// a client certificate, nil when the environment sets none. The SDK reads
-// the client certificate once, while this configuration reads it again at
-// every new connection, so that a rotated certificate is used without
-// restarting the process. The server certificate authority is read once.
+// a client certificate, nil when the environment sets no client certificate.
+// The SDK reads the client certificate once, while this configuration reads
+// it again at every new connection, so that a rotated certificate is used
+// without restarting the process. The server certificate authority is read
+// once.
 func newOpenTelemetryTLSConfig() (*tls.Config, error) {
 	certFile, keyFile := firstOpenTelemetryClientKeyPair()
 	if certFile == "" {
@@ -289,10 +290,10 @@ func newOpenTelemetryTLSConfig() (*tls.Config, error) {
 				return nil, err
 			}
 
-			// A certificate the server does not accept is not presented,
-			// as the TLS library does with the one the SDK reads: a
-			// server with an optional client authentication keeps
-			// accepting the connection
+			// Send no certificate when the server would not accept it, as
+			// the TLS library does for Config.Certificates. A server with
+			// optional client authentication then still accepts the
+			// connection.
 			if request.SupportsCertificate(&certificate) != nil {
 				return &tls.Certificate{}, nil
 			}
