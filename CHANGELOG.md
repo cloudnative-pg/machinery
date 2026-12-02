@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.2](https://github.com/cloudnative-pg/machinery/compare/v0.7.1...v0.7.2) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([92dae07](https://github.com/cloudnative-pg/machinery/commit/92dae0759a2b8fe27062a3f01c2c2483404f3391))
+
 ## [0.7.1](https://github.com/cloudnative-pg/machinery/compare/v0.7.0...v0.7.1) (2026-12-01)
 
 
