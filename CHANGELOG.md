@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.7.2](https://github.com/cloudnative-pg/machinery/compare/v0.7.1...v0.7.2) (2026-12-26)
+
+
+### Bug Fixes
+
+* **ci:** drop stdout from check-uncommitted ([17f2370](https://github.com/cloudnative-pg/machinery/commit/17f23708aa8f638df581eb262aa4aaaca2aa880e))
+* **deps:** update all non-major go dependencies ([6a898ab](https://github.com/cloudnative-pg/machinery/commit/6a898ab76fb7cca0c5f8c743b66bd9f00bfdb2c4))
+* **deps:** update all non-major go dependencies ([#372](https://github.com/cloudnative-pg/machinery/issues/372)) ([df8414a](https://github.com/cloudnative-pg/machinery/commit/df8414a2eefd7842af47f1ef195878e47dfd65ed))
+* **deps:** update all non-major go dependencies ([#378](https://github.com/cloudnative-pg/machinery/issues/378)) ([0b3cf2a](https://github.com/cloudnative-pg/machinery/commit/0b3cf2a6781456d66e94550b73616b493eddc4b1))
+* **deps:** update all non-major go dependencies ([#380](https://github.com/cloudnative-pg/machinery/issues/380)) ([b551252](https://github.com/cloudnative-pg/machinery/commit/b55125241f4a10dd79655e3efe0ccd6f362f27d8))
+* **deps:** update all non-major go dependencies ([#385](https://github.com/cloudnative-pg/machinery/issues/385)) ([1b42a85](https://github.com/cloudnative-pg/machinery/commit/1b42a85e9db81fb3052c3434911917e8f2d053b6))
+* **deps:** update all non-major go dependencies ([#387](https://github.com/cloudnative-pg/machinery/issues/387)) ([1e3757b](https://github.com/cloudnative-pg/machinery/commit/1e3757bd284c7de8a359516f9685238b7df29bf3))
+* **deps:** update all non-major go dependencies ([#388](https://github.com/cloudnative-pg/machinery/issues/388)) ([d9b74a4](https://github.com/cloudnative-pg/machinery/commit/d9b74a483698b0c6d6697ab1c5985c44b426c002))
+* **deps:** update all non-major go dependencies ([#389](https://github.com/cloudnative-pg/machinery/issues/389)) ([a0c24eb](https://github.com/cloudnative-pg/machinery/commit/a0c24ebb495eb9e6c422c8ba47ce83d5070e86d5))
+* **deps:** update module github.com/onsi/ginkgo/v2 to v2.35.0 ([92dae07](https://github.com/cloudnative-pg/machinery/commit/92dae0759a2b8fe27062a3f01c2c2483404f3391))
+* **deps:** update module github.com/onsi/gomega to v1.46.0 ([#381](https://github.com/cloudnative-pg/machinery/issues/381)) ([3a601df](https://github.com/cloudnative-pg/machinery/commit/3a601dfd92bcbc4b007dfb609cb01731f7a2bed3))
+* **deps:** update module go.opentelemetry.io/proto/otlp to v1.12.0 ([#377](https://github.com/cloudnative-pg/machinery/issues/377)) ([99b280a](https://github.com/cloudnative-pg/machinery/commit/99b280aa03ce60d1462da4fea44db57ce88f1c61))
+* **deps:** update module golang.org/x/sys to v0.51.0 ([#376](https://github.com/cloudnative-pg/machinery/issues/376)) ([caf0eac](https://github.com/cloudnative-pg/machinery/commit/caf0eac8d377ca3c5bda922c85d84c086ca98282))
+* **deps:** update module k8s.io/apimachinery to v0.37.4 ([#373](https://github.com/cloudnative-pg/machinery/issues/373)) ([57c1456](https://github.com/cloudnative-pg/machinery/commit/57c14567853fe0c1951b0ccb75e4cf51e37d6ffb))
+
 ## [0.7.1](https://github.com/cloudnative-pg/machinery/compare/v0.7.0...v0.7.1) (2026-12-01)
 
 
